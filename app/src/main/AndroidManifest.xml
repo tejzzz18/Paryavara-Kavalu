@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.paryavarankavalu">
+
+    ```
+    <!-- INTERNET -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- LOCATION -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="ParyavaranKavalu"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ParyavaranKavalu">
+
+        <!-- ROLE SELECTION SCREEN -->
+        <activity
+            android:name=".RoleSelectionActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- LOGIN -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+
+        <!-- MAIN -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- REPORT -->
+        <activity
+            android:name=".ReportActivity"
+            android:exported="false" />
+
+        <!-- MAP -->
+        <activity
+            android:name=".MapActivity"
+            android:exported="false" />
+
+        <!-- LEADERBOARD -->
+        <activity
+            android:name=".LeaderboardActivity"
+            android:exported="false" />
+
+        <!-- MY REPORTS -->
+        <activity
+            android:name=".MyReportsActivity"
+            android:exported="false" />
+
+        <!-- NOTICES -->
+        <activity
+            android:name=".NoticeActivity"
+            android:exported="false" />
+
+        <!-- PUBLISH NOTICE -->
+        <activity
+            android:name=".PublishNoticeActivity"
+            android:exported="false" />
+
+        <!-- ADMIN LOGIN -->
+        <activity
+            android:name=".AdminLoginActivity"
+            android:exported="false" />
+
+        <!-- ADMIN DASHBOARD -->
+        <activity
+            android:name=".admin.AdminDashboardActivity"
+            android:exported="false" />
+
+    </application>
+    ```
+
+</manifest>

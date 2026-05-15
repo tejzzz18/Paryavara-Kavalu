@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EEF5EC">
+
+    <!-- TOP GREEN AREA -->
+
+    <View
+        android:id="@+id/topGreen"
+        android:layout_width="match_parent"
+        android:layout_height="360dp"
+        android:background="@drawable/green_gradient"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <!-- ECO ILLUSTRATION -->
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        app:cardCornerRadius="28dp"
+        app:cardElevation="12dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp">
+
+        <ImageView
+            android:id="@+id/imgEco"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/eco"
+            android:scaleType="centerCrop"/>
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- WHITE PREMIUM CARD -->
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardLogin"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="24dp"
+        app:cardCornerRadius="36dp"
+        app:cardElevation="14dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center_horizontal"
+            android:background="#FFFFFF">
+
+            <!-- APP NAME -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Paryavaran-Kavalu"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#0B5D1E"/>
+
+            <!-- SUBTITLE -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Smart Waste Reporting Platform"
+                android:textSize="18sp"
+                android:textColor="#5F6368"
+                android:layout_marginTop="10dp"/>
+
+            <!-- TAGLINE -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Together for a Cleaner Tomorrow 🌱"
+                android:textSize="17sp"
+                android:textColor="#888888"
+                android:gravity="center"
+                android:layout_marginTop="18dp"/>
+
+            <!-- BUTTON -->
+
+            <Button
+                android:id="@+id/btnStart"
+                android:layout_width="match_parent"
+                android:layout_height="62dp"
+                android:text="Get Started"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:textColor="@android:color/white"
+                android:background="@drawable/button_green"
+                android:layout_marginTop="32dp"
+                android:padding="14dp"/>
+
+            <!-- FOOTER -->
+
+            <TextView
+                android:id="@+id/marqueeText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🌱 Report Waste • Earn Eco Points • Build Cleaner India •"
+                android:textColor="#0B5D1E"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:singleLine="true"
+                android:ellipsize="marquee"
+                android:marqueeRepeatLimit="marquee_forever"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:scrollHorizontally="true"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:layout_marginTop="18dp"
+                android:gravity="center_vertical"/>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
